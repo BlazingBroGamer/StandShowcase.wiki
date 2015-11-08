@@ -16,3 +16,7 @@ Notes:
 /sc speed - Changes the speed of the rotation
 
 /sc delete - Delete a stand by right clicking after using this command
+
+/sc deleteall - Delete every existing stand
+
+/sc align - Align every stand to make it look the same way
