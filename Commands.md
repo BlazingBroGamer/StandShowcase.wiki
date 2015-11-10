@@ -6,8 +6,9 @@ Every command starts with a /sc or /showcase
 
 
 Notes:
-* Data must be there, even if it is 0
+* Data must be there, even if it is 0 - 0 does not need to be there in the latest update
 * The item will be generated at your feet
+* If you put hand instead for the itemid, it will place the item in your hand
 
 /sc reload - Reloads the plugin
 
