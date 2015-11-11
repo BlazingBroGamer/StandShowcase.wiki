@@ -21,3 +21,5 @@ Notes:
 /sc deleteall - Delete every existing stand
 
 /sc align - Align every stand to make it look the same way
+
+/sc addslide [ItemName:Data] - Make a slide for the stand you click after using this command
