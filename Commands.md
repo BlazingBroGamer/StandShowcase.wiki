@@ -23,3 +23,7 @@ Notes:
 /sc align - Align every stand to make it look the same way
 
 /sc addslide [ItemName:Data] - Make a slide for the stand you click after using this command
+
+/sc stop - Stop all stand movements
+
+/sc resume - Resume all stand movements
